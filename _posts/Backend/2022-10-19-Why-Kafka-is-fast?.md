@@ -1,8 +1,8 @@
 ---
 title: Why Kafka is fast?
-tags: [kafka, queue]
-categories: [Backend]
-date : 2022-10-19 00:00:00
+categories: [배운 것]
+tags: [kafka]
+date: 2022-10-19 00:00:00 +0900
 ---
 # Why Kafka is fast?
 

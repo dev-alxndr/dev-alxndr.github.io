@@ -1,8 +1,8 @@
 ---
-title: Insert...select duplicate key update Deadlock에 대하여
-tags: [mysql]
-categories: [DB]
-date: 2024-01-03 18:36:49
+title: "Insert...select duplicate key update Deadlock에 대하여"
+categories: [배운 것]
+tags: [mysql, lock]
+date: 2024-01-03 18:36:49 +0900
 ---
 ### 문제
 
@@ -48,8 +48,9 @@ Exclusive Lock을 획득하게됨
 ![](/assets/img/d9e37384c8d5a45cfd5eac199a0f80e5.png)
 서로 Shared Lock 획득을 기다리다가 Deadlock이 터진다.
 
-> [!info] 
+
 > 각 트랜잭션은 배타적 잠금을 획득하기 전에 다른 트랜잭션이 공유 잠금을 해제할 때까지 기다리고 있습니다. 어느 쪽도 먼저 잠금을 해제하려고 하지 않으므로(다른 쪽이 잠금을 해제하기를 기다리고 있으므로) 교착 상태가 발생합니다.
+{: .prompt-info }
 
 ### 해결 방법
 

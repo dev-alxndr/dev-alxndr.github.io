@@ -1,8 +1,8 @@
 ---
 title: Spring Security CORS Exception
-tags: [spring, CORS]
-categories: [TIL]
-date: 2023-02-17 17:38:01
+categories: [배운 것]
+tags: [spring, cors]
+date: 2023-02-17 17:38:01 +0900
 ---
 
 서비스에서 QA 중 CORS 오류가 발생

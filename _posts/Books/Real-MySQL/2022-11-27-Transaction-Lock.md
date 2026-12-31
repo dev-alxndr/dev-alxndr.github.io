@@ -1,10 +1,10 @@
 ---
-title: Transaction & Lock
-tags: [Real-MySQL, Transaction, Lock, Mysql]
-categories: [Books, Real-MySQL]
-date: 2022-11-27 22:11:01
+title: "Transaction & Lock"
+categories: [배운 것]
+tags: [mysql, lock, transaction, real-mysql]
+date: 2022-11-27 22:11:01 +0900
 ---
-[Real MySQL 8.0 (1권) - YES24](http://www.yes24.com/Product/Goods/103415627) 을 읽고 정리했습니다.
+[Real MySQL 8.0 (1권) - YES24](https://www.yes24.com/Product/Goods/103415627) 을 읽고 정리했습니다.
 
 # 5. Transaction & Lock
 ## Transaction

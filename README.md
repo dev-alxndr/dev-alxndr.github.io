@@ -1,46 +1,26 @@
-# Chirpy Starter [![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)](https://rubygems.org/gems/jekyll-theme-chirpy) [![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+# dev-alxndr.github.io
 
-When installing the [**Chirpy**][chirpy] theme through [RubyGems.org][gem], Jekyll can only read files in the folders `_includes`, `_layout`, `_sass` and `assets`, as well as a small part of options of the `_config.yml` file from the theme's gem. If you have ever installed this theme gem, you can use the command `bundle info --path jekyll-theme-chirpy` to locate these files.
+배운 것과 생각을 적어두는 블로그. [Jekyll](https://jekyllrb.com)과 [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 테마를 쓴다.
 
-The Jekyll organization claims that this is to leave the ball in the user’s court, but this also results in users not being able to enjoy the out-of-the-box experience when using feature-rich themes.
+## 글쓰기
 
-To fully use all the features of **Chirpy**, you need to copy the other critical files from the theme's gem to your Jekyll site. The following is a list of targets:
+`_posts/`에 `YYYY-MM-DD-제목.md`로 만든다. 파일 이름의 제목이 글 주소가 되므로, 올린 뒤에는 바꾸지 않는다.
+
+```yaml
+---
+title: 제목
+categories: [배운 것] # 배운 것 | 생각
+tags: [mysql] # 소문자로 적는다
+date: 2027-01-01 12:00 +0900
+---
+```
+
+`main`에 푸시하면 GitHub Actions가 빌드해서 배포한다.
+글 내용이 아니라 형식만 고친 커밋은 메시지에 `[skip lastmod]`를 넣으면 글의 수정일이 바뀌지 않는다.
+
+## 로컬에서 보기
 
 ```shell
-.
-├── _config.yml
-├── _data
-├── _plugins
-├── _tabs
-└── index.html
+docker run --rm -it -p 4000:4000 -v "$PWD":/site -w /site ruby:3.4 \
+  bash -c "git config --global --add safe.directory /site && bundle install && bundle exec jekyll s -H 0.0.0.0"
 ```
-
-In order to save your time, and to prevent you from missing some files when copying, we extract those files/configurations of the latest version of the **Chirpy** theme and the [CD][CD] workflow to here, so that you can start writing in minutes.
-
-## Prerequisites
-
-Follow the instructions in the [Jekyll Docs](https://jekyllrb.com/docs/installation/) to complete the installation of `Ruby`, `RubyGems`, `Jekyll` and `Bundler`.
-
-## Installation
-
-[**Use this template**][use-template] to generate a brand new repository and name it `<GH_USERNAME>.github.io`, where `GH_USERNAME` represents your GitHub username.
-
-Then clone it to your local machine and run:
-
-```
-$ bundle
-```
-
-## Usage
-
-Please see the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy#documentation).
-
-## License
-
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[use-template]: https://github.com/cotes2020/chirpy-starter/generate
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE

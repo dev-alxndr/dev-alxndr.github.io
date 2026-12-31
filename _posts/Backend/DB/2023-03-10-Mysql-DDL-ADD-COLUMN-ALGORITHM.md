@@ -1,8 +1,8 @@
 ---
 title: DDL ADD COLUMN ALGORITHM
-tags: [Mysql]
-categories: [Backend, DB]
-date: 2023-03-10 20:07:41
+categories: [배운 것]
+tags: [mysql]
+date: 2023-03-10 20:07:41 +0900
 ---
 
 운영환경 테이블에 새로운 컬럼을 추가 해야하는 경우가 생겼다.

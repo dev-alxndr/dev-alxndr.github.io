@@ -1,8 +1,8 @@
 ---
 title: Java Lambda 외부 변수 사용시 문제
-tags: [Java, lambda]
-categories: [TIL]
-date : 2022-11-03 00:00:00
+categories: [배운 것]
+tags: [java]
+date: 2022-11-03 00:00:00 +0900
 ---
 
 `TransactionTemplate.executeWithoutResult(() -> {....})`

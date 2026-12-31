@@ -1,8 +1,8 @@
 ---
 title: MySQL ONLY FULL GROUP BY
-tags: [MySQL]
-categories: [TIL]
-date: 2022-12-21 22:12:57
+categories: [배운 것]
+tags: [mysql]
+date: 2022-12-21 22:12:57 +0900
 ---
 
 ### 발견 경로

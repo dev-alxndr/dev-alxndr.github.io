@@ -1,8 +1,8 @@
 ---
-title: JPA @Converter Mysql Json Type
-tags: [JPA, Converter, Mysql]
-categories: [Backend]
-date: 2023-08-29 21:08:06
+title: "JPA @Converter Mysql Json Type"
+categories: [배운 것]
+tags: [java, jpa, mysql]
+date: 2023-08-29 21:08:06 +0900
 ---
 
 Mysql Json 컬럼을 JPA Entity Field에서 객체로 변환하는 방법 

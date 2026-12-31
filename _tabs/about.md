@@ -1,8 +1,11 @@
 ---
-# the default layout is 'page'
 icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+백엔드 개발자입니다. 일하면서 배운 것과 그때그때 든 생각을 적어둡니다.
+
+- **배운 것**: 공부하거나 문제를 풀면서 알게 된 내용
+- **생각**: 그 밖에 남겨두고 싶은 이야기
+
+정리된 글보다는 메모에 가깝습니다. 틀린 내용이 있으면 댓글로 알려주세요.

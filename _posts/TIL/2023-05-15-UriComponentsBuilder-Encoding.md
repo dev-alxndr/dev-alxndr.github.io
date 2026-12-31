@@ -1,8 +1,8 @@
 ---
 title: UriComponentsBuilder Encoding
-tags: [TIL]
-categories: [TIL]
-date: 2023-05-15 18:39:43
+categories: [배운 것]
+tags: [spring]
+date: 2023-05-15 18:39:43 +0900
 ---
 
 A 서비스에서 B 서비스로 부터 특정 행동을 할 수 있는 URL을 받아서   

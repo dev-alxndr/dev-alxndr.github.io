@@ -1,11 +1,8 @@
 ---
-title: NAT Gateway Connection Rest 이슈 분석
-tags:
-  - AWS
-  - backend
-categories:
-  - Backend
-date: 2024-01-06 18:07
+title: NAT Gateway Connection Reset 이슈 분석
+categories: [배운 것]
+tags: [aws, network]
+date: 2024-01-06 18:07 +0900
 ---
 어느날 부터 개발, QA환경  구독결제 스케줄러에서 Connection Reset 에러가 발생했다.
 스케줄러는 결제모듈에 HTTP를 통해 결제 요청을 하게 되는데 첫번 째 요청만 실패하고
